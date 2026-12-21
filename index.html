@@ -10,23 +10,23 @@
         content="Shopora - Your Style, Your Choice. Shop fashion, electronics, beauty and more.">
 
     <title>Shopora | Your Style, Your Choice</title>
-    <link rel="stylesheet" href="style.css">
- 
+
+    <link rel="stylesheet" href="./style.css">
+
 </head>
 
 <body>
 
 
-    <header>
+    <header class="main-header">
 
-       
+        <!-- Logo -->
         <div class="logo">
             <h1>Shopora</h1>
             <p>Your Style, Your Choice.</p>
         </div>
 
-       
-        <form action="pages/products.html" method="get">
+        <form class="search-form" action="pages/products.html" method="get">
 
             <input
                 type="search"
@@ -39,8 +39,7 @@
 
         </form>
 
-     
-        <nav aria-label="User navigation">
+        <nav class="user-navigation" aria-label="User navigation">
 
             <a href="pages/login.html">Login</a>
 
@@ -54,7 +53,7 @@
 
 
 
-    <nav aria-label="Product categories">
+    <nav class="category-navigation" aria-label="Product categories">
 
         <ul>
 
@@ -81,48 +80,50 @@
     </nav>
 
 
+
     <main>
 
 
-<section class="categories-section">
+        <section class="categories-section">
 
-    <h2>Shop By Category</h2>
+            <h2>Shop By Category</h2>
 
-    <div class="categories-container">
+            <div class="categories-container">
 
-        <article class="category-card">
-            <img src="assets/images/fashion.jpg" alt="Fashion">
-            <h3>Fashion</h3>
-            <a href="pages/products.html?category=fashion">Explore</a>
-        </article>
+                <article class="category-card">
+                    <img src="assets/images/fashion.jpg" alt="Fashion">
+                    <h3>Fashion</h3>
+                    <a href="pages/products.html?category=fashion">Explore</a>
+                </article>
 
-        <article class="category-card">
-            <img src="assets/images/electronics.jpg" alt="Electronics">
-            <h3>Electronics</h3>
-            <a href="pages/products.html?category=electronics">Explore</a>
-        </article>
+                <article class="category-card">
+                    <img src="assets/images/electronics.jpg" alt="Electronics">
+                    <h3>Electronics</h3>
+                    <a href="pages/products.html?category=electronics">Explore</a>
+                </article>
 
-        <article class="category-card">
-            <img src="assets/images/beauty.jpg" alt="Beauty">
-            <h3>Beauty</h3>
-            <a href="pages/products.html?category=beauty">Explore</a>
-        </article>
+                <article class="category-card">
+                    <img src="assets/images/beauty.jpg" alt="Beauty">
+                    <h3>Beauty</h3>
+                    <a href="pages/products.html?category=beauty">Explore</a>
+                </article>
 
-        <article class="category-card">
-            <img src="assets/images/home.jpg" alt="Home Essentials">
-            <h3>Home Essentials</h3>
-            <a href="pages/products.html?category=home">Explore</a>
-        </article>
+                <article class="category-card">
+                    <img src="assets/images/home.jpg" alt="Home Essentials">
+                    <h3>Home Essentials</h3>
+                    <a href="pages/products.html?category=home">Explore</a>
+                </article>
 
-        <article class="category-card">
-            <img src="assets/images/mobiles.jpg" alt="Mobiles">
-            <h3>Mobiles</h3>
-            <a href="pages/products.html?category=mobiles">Explore</a>
-        </article>
+                <article class="category-card">
+                    <img src="assets/images/mobiles.jpg" alt="Mobiles">
+                    <h3>Mobiles</h3>
+                    <a href="pages/products.html?category=mobiles">Explore</a>
+                </article>
 
-    </div>
+            </div>
 
-</section>
+        </section>
+
 
 
         <section class="hero-section">
@@ -131,7 +132,10 @@
 
                 <h2>Big Shopping Days Are Here!</h2>
 
-                <p>Discover your favourite products at amazing prices.</p>
+                <p>
+                    Discover your favourite products
+                    at amazing prices.
+                </p>
 
                 <a href="pages/products.html">Shop Now</a>
 
@@ -145,14 +149,13 @@
         </section>
 
 
-        <
+
         <section class="recommended-section">
 
             <h2>Recommended For You</h2>
 
             <div class="product-container">
 
-                <!-- Product 1 -->
                 <article class="product-card">
 
                     <img
@@ -164,14 +167,11 @@
 
                     <p>Starting at ₹499</p>
 
-                    <a href="pages/product-details.html">
-                        View Product
-                    </a>
+                    <a href="pages/product-details.html">View Product</a>
 
                 </article>
 
 
-               
                 <article class="product-card">
 
                     <img
@@ -183,14 +183,11 @@
 
                     <p>Starting at ₹199</p>
 
-                    <a href="pages/product-details.html">
-                        View Product
-                    </a>
+                    <a href="pages/product-details.html">View Product</a>
 
                 </article>
 
 
-        
                 <article class="product-card">
 
                     <img
@@ -202,14 +199,11 @@
 
                     <p>Starting at ₹9,999</p>
 
-                    <a href="pages/product-details.html">
-                        View Product
-                    </a>
+                    <a href="pages/product-details.html">View Product</a>
 
                 </article>
 
 
-            
                 <article class="product-card">
 
                     <img
@@ -221,9 +215,7 @@
 
                     <p>Starting at ₹299</p>
 
-                    <a href="pages/product-details.html">
-                        View Product
-                    </a>
+                    <a href="pages/product-details.html">View Product</a>
 
                 </article>
 
@@ -232,7 +224,8 @@
         </section>
 
 
-      
+    
+
         <section class="trending-section">
 
             <h2>Trending Products</h2>
@@ -250,9 +243,7 @@
 
                     <p>Starting at ₹149</p>
 
-                    <a href="pages/product-details.html">
-                        Explore Now
-                    </a>
+                    <a href="pages/product-details.html">Explore Now</a>
 
                 </article>
 
@@ -268,9 +259,7 @@
 
                     <p>Starting at ₹799</p>
 
-                    <a href="pages/product-details.html">
-                        Explore Now
-                    </a>
+                    <a href="pages/product-details.html">Explore Now</a>
 
                 </article>
 
@@ -278,6 +267,8 @@
 
         </section>
 
+
+       
 
         <section class="custom-corner">
 
@@ -297,7 +288,8 @@
         </section>
 
 
-     
+    
+
         <section class="offers-section">
 
             <h2>Special Offers</h2>
@@ -316,9 +308,9 @@
     </main>
 
 
-   
+  
 
-    <footer>
+    <footer class="main-footer">
 
         <div class="footer-container">
 
@@ -359,15 +351,17 @@
             <section>
                 <h3>Follow Us</h3>
 
-                <a href="#">Instagram</a>
-                <a href="#">Facebook</a>
-                <a href="#">LinkedIn</a>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
 
             </section>
 
         </div>
 
-        <p>
+        <p class="copyright">
             &copy; 2026 Shopora. All Rights Reserved.
         </p>
 
