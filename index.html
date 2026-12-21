@@ -1,15 +1,334 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <meta name="description" content="Shopora - Your Style , Your Choice.">
-        <title>Shopora | Your Style, Your Choice</title>
-</head>
-<body>
-        <h1> Welcome To, SHOPORA</h1>
 
-        <p>Your Style, Your Choice...</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Shopora - Your Style, Your Choice. Shop fashion, electronics, beauty and more.">
+
+    <title>Shopora | Your Style, Your Choice</title>
+</head>
+
+<body>
+
+
+    <header>
+
+        <!-- Website Logo -->
+        <div class="logo">
+            <h1>Shopora</h1>
+            <p>Your Style, Your Choice.</p>
+        </div>
+
+       
+        <form action="pages/products.html" method="get">
+
+            <input
+                type="search"
+                name="search"
+                placeholder="Search for products, brands and more"
+                aria-label="Search products"
+            >
+
+            <button type="submit">Search</button>
+
+        </form>
+
+     
+        <nav aria-label="User navigation">
+
+            <a href="pages/login.html">Login</a>
+
+            <a href="pages/account.html">My Account</a>
+
+            <a href="pages/cart.html">Cart (0)</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <nav aria-label="Product categories">
+
+        <ul>
+
+            <li><a href="pages/products.html">All Products</a></li>
+
+            <li><a href="pages/products.html?category=fashion">Fashion</a></li>
+
+            <li><a href="pages/products.html?category=mobiles">Mobiles</a></li>
+
+            <li><a href="pages/products.html?category=electronics">Electronics</a></li>
+
+            <li><a href="pages/products.html?category=beauty">Beauty</a></li>
+
+            <li><a href="pages/products.html?category=home">Home</a></li>
+
+            <li><a href="pages/products.html?category=appliances">Appliances</a></li>
+
+            <li><a href="pages/products.html?category=books">Books</a></li>
+
+            <li><a href="pages/custom-corner.html">Custom Corner</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <main>
+
+        <section class="hero-section">
+
+            <div class="hero-banner">
+
+                <h2>Big Shopping Days Are Here!</h2>
+
+                <p>Discover your favourite products at amazing prices.</p>
+
+                <a href="pages/products.html">Shop Now</a>
+
+                <img
+                    src="assets/images/hero-banner.jpg"
+                    alt="Shopora shopping sale banner"
+                >
+
+            </div>
+
+        </section>
+
+
+        <
+        <section class="recommended-section">
+
+            <h2>Recommended For You</h2>
+
+            <div class="product-container">
+
+                <!-- Product 1 -->
+                <article class="product-card">
+
+                    <img
+                        src="assets/images/product-1.jpg"
+                        alt="Women's fashion collection"
+                    >
+
+                    <h3>Women's Fashion</h3>
+
+                    <p>Starting at ₹499</p>
+
+                    <a href="pages/product-details.html">
+                        View Product
+                    </a>
+
+                </article>
+
+
+               
+                <article class="product-card">
+
+                    <img
+                        src="assets/images/product-2.jpg"
+                        alt="Beauty and skincare products"
+                    >
+
+                    <h3>Beauty Essentials</h3>
+
+                    <p>Starting at ₹199</p>
+
+                    <a href="pages/product-details.html">
+                        View Product
+                    </a>
+
+                </article>
+
+
         
+                <article class="product-card">
+
+                    <img
+                        src="assets/images/product-3.jpg"
+                        alt="Latest smartphone"
+                    >
+
+                    <h3>Latest Mobiles</h3>
+
+                    <p>Starting at ₹9,999</p>
+
+                    <a href="pages/product-details.html">
+                        View Product
+                    </a>
+
+                </article>
+
+
+            
+                <article class="product-card">
+
+                    <img
+                        src="assets/images/product-4.jpg"
+                        alt="Home decoration products"
+                    >
+
+                    <h3>Home Essentials</h3>
+
+                    <p>Starting at ₹299</p>
+
+                    <a href="pages/product-details.html">
+                        View Product
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+      
+        <section class="trending-section">
+
+            <h2>Trending Products</h2>
+
+            <div class="product-container">
+
+                <article class="product-card">
+
+                    <img
+                        src="assets/images/product-5.jpg"
+                        alt="Fashion accessories"
+                    >
+
+                    <h3>Fashion Accessories</h3>
+
+                    <p>Starting at ₹149</p>
+
+                    <a href="pages/product-details.html">
+                        Explore Now
+                    </a>
+
+                </article>
+
+
+                <article class="product-card">
+
+                    <img
+                        src="assets/images/product-6.jpg"
+                        alt="Wireless headphones"
+                    >
+
+                    <h3>Wireless Headphones</h3>
+
+                    <p>Starting at ₹799</p>
+
+                    <a href="pages/product-details.html">
+                        Explore Now
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="custom-corner">
+
+            <h2>Custom Corner</h2>
+
+            <h3>Make It Yours!</h3>
+
+            <p>
+                Add your own creativity to your favourite products.
+                Choose colours, add text and create something unique.
+            </p>
+
+            <a href="pages/custom-corner.html">
+                Create Your Own Product
+            </a>
+
+        </section>
+
+
+     
+        <section class="offers-section">
+
+            <h2>Special Offers</h2>
+
+            <p>
+                Discover exciting deals and exclusive shopping offers
+                at Shopora.
+            </p>
+
+            <a href="pages/products.html">
+                Explore All Offers
+            </a>
+
+        </section>
+
+    </main>
+
+
+   
+
+    <footer>
+
+        <div class="footer-container">
+
+            <section>
+                <h3>About Shopora</h3>
+
+                <p>
+                    Shopora is your destination for shopping
+                    and personalized products.
+                </p>
+            </section>
+
+
+            <section>
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/products.html">Products</a></li>
+                    <li><a href="pages/custom-corner.html">Custom Corner</a></li>
+                    <li><a href="pages/cart.html">Shopping Cart</a></li>
+                </ul>
+            </section>
+
+
+            <section>
+                <h3>Customer Support</h3>
+
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                </ul>
+            </section>
+
+
+            <section>
+                <h3>Follow Us</h3>
+
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+
+            </section>
+
+        </div>
+
+        <p>
+            &copy; 2026 Shopora. All Rights Reserved.
+        </p>
+
+    </footer>
+
 </body>
+
 </html>
