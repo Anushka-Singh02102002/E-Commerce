@@ -12,7 +12,7 @@
     <title>Shopora | Your Style, Your Choice</title>
 
     <link rel="stylesheet" href="./style.css">
-
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
@@ -20,7 +20,7 @@
 
     <header class="main-header">
 
-        <!-- Logo -->
+       
         <div class="logo">
             <h1>Shopora</h1>
             <p>Your Style, Your Choice.</p>
@@ -35,19 +35,34 @@
                 aria-label="Search products"
             >
 
-            <button type="submit">Search</button>
-
+          <button type="submit">
+    <i data-lucide="search"></i>
+</button>
         </form>
 
-        <nav class="user-navigation" aria-label="User navigation">
+<nav class="user-navigation">
+    <a href="#">
+        <i data-lucide="user-round"></i>
+        <span>Login</span>
+    </a>
 
-            <a href="pages/login.html">Login</a>
+    <a href="#">
+        <i data-lucide="circle-user-round"></i>
+        <span>Account</span>
+    </a>
 
-            <a href="pages/account.html">My Account</a>
+  
+<a href="#" class="cart-link">
+    <i data-lucide="shopping-cart"></i>
+    <span>Cart</span>
+    <span class="cart-count">0</span>
+</a>
 
-            <a href="pages/cart.html">Cart (0)</a>
-
-        </nav>
+    <a href="#">
+    <i data-lucide="heart"></i>
+    <span>Wishlist</span>
+</a>
+</nav>
 
     </header>
 
@@ -91,13 +106,13 @@
             <div class="categories-container">
 
                 <article class="category-card">
-                    <img src="assets/images/fashion.jpg" alt="Fashion">
+                    <img src="./assets/images/fashion.jpg" alt="Fashion">
                     <h3>Fashion</h3>
                     <a href="pages/products.html?category=fashion">Explore</a>
                 </article>
 
                 <article class="category-card">
-                    <img src="assets/images/electronics.jpg" alt="Electronics">
+                    <img src="./assets/images/electronics.jpg" alt="Electronics">
                     <h3>Electronics</h3>
                     <a href="pages/products.html?category=electronics">Explore</a>
                 </article>
@@ -115,9 +130,9 @@
                 </article>
 
                 <article class="category-card">
-                    <img src="assets/images/mobiles.jpg" alt="Mobiles">
-                    <h3>Mobiles</h3>
-                    <a href="pages/products.html?category=mobiles">Explore</a>
+                    <img src="assets/images/books.jpg" alt="Books">
+                    <h3>Books</h3>
+                    <a href="pages/products.html?category=books">Explore</a>
                 </article>
 
             </div>
@@ -366,6 +381,9 @@
         </p>
 
     </footer>
+    <script>
+    lucide.createIcons();
+</script>
 
 </body>
 
