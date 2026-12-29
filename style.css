@@ -530,3 +530,48 @@ button {
     left: 12px;
 }
 
+.category-navigation ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.category-navigation a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    transition: 0.3s;
+}
+
+.category-navigation a i {
+    width: 19px;
+    height: 19px;
+    stroke-width: 1.8;
+}
+
+.category-navigation a:hover {
+    color: #2563eb;
+}
+.category-card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    border-radius: 10px;
+}
+.hero-banner img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-top: 20px;
+}
